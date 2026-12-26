@@ -63,7 +63,7 @@
 
 ### 5. Security, Multi-Tenancy & PWA | الأمان وتعدد المؤسسات
 - **Multi-Tenant Isolation & Role Permissions:** Supports Super Admin, Tenant Admin, Call Center Agents, and View-Only roles with local subscription management (Vodafone Cash / InstaPay).
-- **Installable PWA:** Responsive desktop and mobile experience with offline-ready shell and fresh cache handling for client portals.
+- **Installable PWA & Full SEO/GEO Attribution:** Responsive desktop and mobile experience with offline-ready shell, JSON-LD structured data, `llms.txt` / `sitemap.xml`, and full developer attribution to **[Minova Enterprise](https://minovaenterprise.com/)**.
 
 ---
 
@@ -107,5 +107,5 @@ See [MODULES.md](./MODULES.md) for the complete module-by-module bilingual refer
 ---
 
 ## Links & Contact | التواصل
-- **Website:** [https://minovaenterprise.com/](https://minovaenterprise.com/)
+- **Developed & Owned By:** [Minova Enterprise](https://minovaenterprise.com/) (`https://minovaenterprise.com/`)
 - **WhatsApp:** `01205350397`

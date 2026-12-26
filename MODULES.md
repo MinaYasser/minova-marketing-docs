@@ -33,5 +33,5 @@ Minova Marketing Hub organizes its capabilities across two streamlined agency wo
 
 ---
 
-## Learn More
-Visit **[minovaenterprise.com](https://minovaenterprise.com/)** or contact us directly via WhatsApp at **01205350397**.
+## Developed & Published By
+**Minova Enterprise** — Visit **[minovaenterprise.com](https://minovaenterprise.com/)** (`https://minovaenterprise.com/`) or contact us directly via WhatsApp at **01205350397**.

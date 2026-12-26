@@ -1,30 +1,69 @@
-# Minova Marketing Hub — Enterprise Agency, CRM & Marketing Automation Platform
+<div align="center">
 
-**Developed by [Minova Enterprise](https://minovaenterprise.com/)**
+<img src="./screenshots/minova-logo.png" alt="Minova Marketing Hub Logo" width="110" />
 
-Minova Marketing Hub is an all-in-one multi-tenant SaaS platform built for digital agencies, software houses, and sales/marketing teams. It combines **multi-channel outreach**, **automated lead extraction**, **team task & call-center operations**, **financial & loyalty tracking**, **domain/hosting renewal automation with Google Calendar sync**, and a **branded bilingual Client Project Portal**.
+# Minova Marketing Hub — Enterprise Agency, CRM & Growth Platform
+
+**منظومة مينوفا المتكاملة للتسويق الذكي، المبيعات، المالية، وإدارة مشاريع العملاء**
+
+[![Minova Enterprise](https://img.shields.io/badge/Powered%20by-Minova%20Enterprise-7C5CFF?style=flat-square)](https://minovaenterprise.com/)
+[![Bilingual](https://img.shields.io/badge/UI-Arabic%20RTL%20%7C%20English%20LTR-3B82F6?style=flat-square)](#)
+[![Architecture](https://img.shields.io/badge/Stack-React%2019%20%7C%20Node.js%20%7C%20SQL%20Server%20%7C%20Docker-10B981?style=flat-square)](#)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-01205350397-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/201205350397)
+
+> Official Public Showcase & Documentation by **[Minova Enterprise](https://minovaenterprise.com/)**.  
+> مستودع التعريف الرسمي ومميزات منظومة **Minova Marketing Hub** باللغتين العربية والإنجليزية.
+
+</div>
 
 ---
 
-## Core Pillars
+## Visual Showcase | صور حية من المنصة وبوابة العملاء
 
-### 1. Multi-Channel Outreach & Growth Automation
-- **3-Slot WhatsApp Campaign Engine:** Multi-session routing with smart delays, personalized variables, contact/group management, and delivery tracking.
-- **Email & Telegram Broadcasts:** Bulk campaigns with SMTP configuration, templates, and scheduling.
-- **Smart Social Autoposter & Auto-Reply:** Content publishing and comment/DM automation workflows.
-- **AI Sales Funnels & Growth Tools:** Gemini-powered copywriting, marketing strategy, and conversion workflows.
+| Platform Landing & Value Overview | Complete Marketing & CRM Toolkit |
+| :---: | :---: |
+| <img src="./screenshots/landing-hero.png" alt="Minova Landing Hero" width="100%" /> | <img src="./screenshots/landing-features.png" alt="Minova System Features" width="100%" /> |
 
-### 2. Lead Intelligence & B2B Scraping
-- **Google Maps & Social Lead Scraper:** Targeted business data extraction directly into tenant CRM pipelines.
-- **Call Center & Lead Distribution:** Assign leads to agents, track call outcomes, and schedule follow-up reminders.
+### Executive Client Project Portal (`/portal/<client-slug>`)
 
-### 3. Agency Operations, Finance & Infrastructure
-- **Financial Tracker & Loyalty Cashback:** Record deals, costs, debts, scheduled installment reminders, receipts, and customer reward points.
-- **Domains & Hosting Lifecycle + Google Calendar Sync:** Automatic expiry calculation (`1Y - 1 month` alerts), separate or unified Domain & Hosting records created directly from Finance deals, and two-step automatic Google Calendar event syncing.
+| Desktop Portfolio View (EN) | Mobile Arabic RTL Hero | Mobile EN Deliverables Scope |
+| :---: | :---: | :---: |
+| <img src="./screenshots/portal-desktop-en.png" alt="Client Portal Desktop EN" width="100%" /> | <img src="./screenshots/portal-mobile-ar.png" alt="Client Portal Mobile AR" width="260" /> | <img src="./screenshots/portal-mobile-en.png" alt="Client Portal Mobile EN" width="260" /> |
 
-### 4. Client Documentation & Branded Public Tracking Portal
-- **Internal Client Profiles (`ملفات العملاء 📋`):** Auto-generated from Finance deals or created manually from curated bilingual templates (Website Full Package with Domain, Hosting/SSL, Bilingual AR/EN, SEO, GEO, Full-Year Support; E-Commerce; Digital Marketing).
-- **Executive Client Portal (`/portal/<client-slug>`):** Mobile-first portfolio dashboard featuring an Obsidian & Aurora hero showcase, orbital animated progress gauge, 4-stage milestone pipeline, collapsible categorized deliverables (`Completed`, `In Progress`, `Ongoing Full Year`, `Ongoing Until Date`), revision logs, domain status, optional financial summary, instant Arabic/English toggle, and direct WhatsApp CTA (`01205350397`).
+<div align="center">
+  <img src="./screenshots/analytics-3d.jpg" alt="Minova Analytics & Growth Suite" width="760" />
+</div>
+
+---
+
+## Complete Feature Catalog | جميع مميزات المنصة بالتفصيل
+
+### 1. Multi-Channel Outreach & AI Content | محركات التواصل والمحتوى الذكي
+- **3-Slot WhatsApp Engine:** Connect up to 3 WhatsApp sessions with automatic round-robin load balancing, smart human-like delays, personalized `{NAME}` / `{COMPANY}` Spintax variables, group & contact extraction, drip follow-up sequences, blacklist safety, and scheduled broadcasts.
+- **Gemini AI Auto-Publisher & Auto-Reply:** Generate multiple viral social post variations using AI, schedule campaigns across Facebook, Instagram, LinkedIn, TikTok, and YouTube via visual calendar, and automate keyword-triggered comment replies & private Auto-DMs.
+- **Email & Telegram Broadcasts:** Responsive HTML email sequences over custom SMTP with open/click tracking, plus interactive broadcasts to Telegram channels and groups.
+- **Visual AI Sales Funnels:** Drag-and-drop pipeline stages, funnel cloning, and webhook automation.
+
+### 2. B2B Lead Scraper & Smart Call Center | جلب العملاء والكول سنتر
+- **Google Maps & Social Lead Scraper:** Extract targeted businesses, phone numbers, star ratings, addresses, and websites by keyword and location with automatic deduplication and Excel/CSV export.
+- **Smart Call Center & Lead Distribution:** Fair Round-Robin or manual lead assignment for agents, call session logs, disposition tracking, follow-up alerts, and a **Live AI Objection Handler** offering real-time closing scripts.
+- **Team Tasks, OKR Strategic Plans & KPI Leaderboard:** Manage internal teams/sub-teams, track weekly/monthly/yearly business OKRs, auto-calculate sales commissions, and trigger celebratory chimes when deals close.
+
+### 3. Finance CRM, Domains/Hosting & Google Calendar | المالية والدومينات والمزامنة
+- **Financial Ledger, Installments & Loyalty Points:** Record sales, service costs, net profit, customer balances/debts, scheduled installment calendars, monthly analytics, customer loyalty cashback points, and auto-generated WhatsApp payment receipts.
+- **Automated Domains & Hosting Sync:** Add **Domain**, **Hosting**, or **Both** (unified or separated) directly while creating a sale in Financials — automatically creating renewal tracking (`1Y - 1 month` alerts), `.ics` calendar feeds, and **two-step automatic Google Calendar synchronization**.
+
+### 4. Client Documentation Hub & Branded Portal | ملفات العملاء وبوابة المتابعة التفاعلية
+- **Client Documentation Hub (`ملفات العملاء 📋`):** Auto-generates a project profile directly from Finance deals or curated bilingual presets (**Full Website Package** with Domain, Cloud Hosting & SSL, Bilingual AR+EN, SEO, GEO for AI engines, Full-Year Support; **E-Commerce Store**; **Marketing Package**).
+- **Custom Client Name Links (`/portal/<client-name>`):** Human-friendly portal URLs generated from each client's English name (with automatic uniqueness checks and instant WhatsApp link sharing).
+- **Executive Portfolio Experience:**
+  - Deep **Obsidian & Aurora** hero card featuring a glowing orbital telemetry progress gauge (`%`), **4-stage delivery timeline** (`Blueprint → Engineering → Polish & QA → Live Launch`), horizontal **Delivered Milestones Spotlight**, and collapsible categorized scope sections with search.
+  - Flexible deliverable statuses: **Completed (`خلصت`)**, **In Progress (`شغالين فيها`)**, **Ongoing Full Year (`مستمرة طول السنة`)**, **Ongoing Until Date (`مستمرة حتى تاريخ`)** with validity countdown bars, and **Planned (`في الخطة`)**.
+  - Revision tracker, linked domain/hosting expiry cards, bilingual **Arabic (RTL) / English (LTR)** instant toggle (translating categories & preset templates automatically), **Dark / Light** mode, and floating **WhatsApp (`01205350397`) + `minovaenterprise.com`** quick dock.
+
+### 5. Security, Multi-Tenancy & PWA | الأمان وتعدد المؤسسات
+- **Multi-Tenant Isolation & Role Permissions:** Supports Super Admin, Tenant Admin, Call Center Agents, and View-Only roles with local subscription management (Vodafone Cash / InstaPay).
+- **Installable PWA:** Responsive desktop and mobile experience with offline-ready shell and fresh cache handling for client portals.
 
 ---
 
@@ -32,41 +71,41 @@ Minova Marketing Hub is an all-in-one multi-tenant SaaS platform built for digit
 
 ```
 +-------------------------------------------------------------------+
-|  Client SPA (React 19 + Vite + Custom Design System + PWA SW)     |
+|  Client SPA (React 19 + Vite + Responsive Design System + PWA)    |
 |  - Internal Agency Workspace (Dashboard, CRM, Finance, Docs Hub)  |
-|  - Public Branded Client Portal (/portal/:slug - RTL/LTR, Dark/Lt)|
+|  - Public Executive Client Portal (/portal/:slug - AR/EN, Dark/Lt)|
 +---------------------------------+---------------------------------+
                                   | REST API + SSE Real-Time Events
 +---------------------------------v---------------------------------+
 |  Backend Core (Node.js + Express + Docker Alpine + Chromium)      |
-|  - JWT Multi-Tenant Auth & SuperAdmin Controls                    |
-|  - Background Marketing & Reminder Worker                         |
-|  - Google Calendar OAuth2 Integration                             |
+|  - Multi-Tenant JWT Auth, RBAC & SuperAdmin Governance            |
+|  - Background Marketing, Domain Alerts & Reminder Worker          |
+|  - Google Calendar OAuth2 Sync & Receipt Renderer                 |
 +---------------------------------+---------------------------------+
                                   | mssql
 +---------------------------------v---------------------------------+
 |  Database (Microsoft SQL Server)                                  |
-|  - Multi-Tenant Isolation, Financials, Campaigns & Client Portals |
+|  - Isolated Multi-Tenant CRM, Financials, Domains & Portals       |
 +-------------------------------------------------------------------+
 ```
 
 ---
 
-## Module Reference
-See [MODULES.md](./MODULES.md) for a full module-by-module guide in English and Arabic.
-
----
-
-## Links & Contact
-- **Company:** [Minova Enterprise](https://minovaenterprise.com/)
-- **WhatsApp:** `01205350397`
+## Module Guide | دليل الأقسام
+See [MODULES.md](./MODULES.md) for the complete module-by-module bilingual reference table.
 
 ---
 
 ## نبذة سريعة بالعربية 🇪🇬
 
-**Minova Marketing Hub** هي منصة SaaS متكاملة للشركات ووكالات التسويق والبرمجيات تضم:
-- **أتمتة التسويق متعدد القنوات:** حملات واتساب بـ 3 خطوط وتدوير ذكي، حملات إيميل وتيليجرام، ونشر ذكي وردود تلقائية على فيسبوك وإنستجرام، بالإضافة إلى أقماع مبيعات بالذكاء الاصطناعي.
-- **استخراج وإدارة العملاء المحتملين:** جلب عملاء B2B من خرائط جوجل ومنصات السوشيال ميديا وتوزيعهم على فريق الكول سنتر والمبيعات.
-- **المالية والدومينات والاستضافة:** تسجيل الإيرادات والمصروفات والمديونيات والأقساط ونقاط الولاء، مع نزول الدومينات والاستضافة تلقائياً ومزامنتها مع تقويم Google وتذكير التجديد قبل الانتهاء بشهر.
-- **بورتفوليو ودوكومنتيشن وبوابة متابعة للعميل (`/portal/<slug>`):** توثيق كامل لبنود كل مشروع وبنود مستمرة طول السنة أو حتى تاريخ معين، التعديلات، والدومينات في صفحة متجاوبة للموبايل باللغتين العربية والإنجليزية برابط خاص باسم العميل.
+**Minova Marketing Hub** هي منظومة متكاملة من تطوير **[Minova Enterprise](https://minovaenterprise.com/)** لإدارة شركات البرمجة والتسويق والمبيعات، وتجمع في مكان واحد بين:
+- حملات الواتساب ثلاثية الخطوط مع التدوير الذكي، وسكرابر خرائط جوجل ومنصات السوشيال لجلب عملاء B2B، والنشر والرد التلقائي بالذكاء الاصطناعي (`Gemini AI`)، وبث الإيميل والتليجرام.
+- الكول سنتر وتوزيع العملاء، أقماع المبيعات، لوحة الشرف وحساب العمولات، خطط الـ OKR، وإدارة المهام والفرق.
+- الإدارة المالية والأرباح والأقساط ونقاط الولاء، مع نزول الدومينات والاستضافة تلقائياً ومزامنتها مع تقويم **Google Calendar** وتنبيهات التجديد قبل الانتهاء بشهر.
+- **ملفات ودوكومنتيشن العملاء وبوابة المتابعة التفاعلية (`/portal/<client-slug>`)** بتصميم بورتفوليو احترافي متجاوب للموبايل وباللغتين العربية والإنجليزية.
+
+---
+
+## Links & Contact | التواصل
+- **Website:** [https://minovaenterprise.com/](https://minovaenterprise.com/)
+- **WhatsApp:** `01205350397`

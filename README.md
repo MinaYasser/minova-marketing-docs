@@ -49,9 +49,9 @@
 - **Smart Call Center & Lead Distribution:** Fair Round-Robin or manual lead assignment for agents, call session logs, disposition tracking, follow-up alerts, and a **Live AI Objection Handler** offering real-time closing scripts.
 - **Team Tasks, OKR Strategic Plans & KPI Leaderboard:** Manage internal teams/sub-teams, track weekly/monthly/yearly business OKRs, auto-calculate sales commissions, and trigger celebratory chimes when deals close.
 
-### 3. Finance CRM, Domains/Hosting & Google Calendar | المالية والدومينات والمزامنة
+### 3. Finance CRM, Domains, Subscriptions & Google Calendar | المالية والدومينات والاشتراكات
 - **Financial Ledger, Installments & Loyalty Points:** Record sales, service costs, net profit, customer balances/debts, scheduled installment calendars, monthly analytics, customer loyalty cashback points, and auto-generated WhatsApp payment receipts.
-- **Automated Domains & Hosting Sync:** Add **Domain**, **Hosting**, or **Both** (unified or separated) directly while creating a sale in Financials — automatically creating renewal tracking (`1Y - 1 month` alerts), `.ics` calendar feeds, and **two-step automatic Google Calendar synchronization**.
+- **Automated Domains, Hosting & Subscriptions Sync:** Add **Domain**, **Hosting**, **Both** (unified or separated), and/or a **Subscription** (`ChatGPT Plus`, `Canva Pro`, AI tools — **Monthly** or **Yearly** with custom duration) directly while creating a sale in Financials — automatically calculating renewal alerts (**1 month** before Domain/Hosting/Yearly expiry; **2 days** before Monthly subscription end), generating `.ics` live calendar feeds, triggering **two-step Google Calendar synchronization**, and sending automatic WhatsApp alerts (`01002072461`).
 
 ### 4. Client Documentation Hub & Branded Portal | ملفات العملاء وبوابة المتابعة التفاعلية
 - **Client Documentation Hub (`ملفات العملاء 📋`):** Auto-generates a project profile directly from Finance deals or curated bilingual presets (**Full Website Package** with Domain, Cloud Hosting & SSL, Bilingual AR+EN, SEO, GEO for AI engines, Full-Year Support; **E-Commerce Store**; **Marketing Package**).
@@ -101,7 +101,7 @@ See [MODULES.md](./MODULES.md) for the complete module-by-module bilingual refer
 **Minova Marketing Hub** هي منظومة متكاملة من تطوير **[Minova Enterprise](https://minovaenterprise.com/)** لإدارة شركات البرمجة والتسويق والمبيعات، وتجمع في مكان واحد بين:
 - حملات الواتساب ثلاثية الخطوط مع التدوير الذكي، وسكرابر خرائط جوجل ومنصات السوشيال لجلب عملاء B2B، والنشر والرد التلقائي بالذكاء الاصطناعي (`Gemini AI`)، وبث الإيميل والتليجرام.
 - الكول سنتر وتوزيع العملاء، أقماع المبيعات، لوحة الشرف وحساب العمولات، خطط الـ OKR، وإدارة المهام والفرق.
-- الإدارة المالية والأرباح والأقساط ونقاط الولاء، مع نزول الدومينات والاستضافة تلقائياً ومزامنتها مع تقويم **Google Calendar** وتنبيهات التجديد قبل الانتهاء بشهر.
+- **Direct Billing & Subscription Management:** الإدارة المالية والأرباح والأقساط ونقاط الولاء، مع نزول الدومينات والاستضافة والاشتراكات (`ChatGPT Plus` / شهري أو سنوي) تلقائياً ومزامنتها مع تقويم **Google Calendar** وتنبيهات واتساب تلقائية (`01002072461`) قبل الدومين بشهر وقبل انتهاء الاشتراك الشهري بيومين.
 - **ملفات ودوكومنتيشن العملاء وبوابة المتابعة التفاعلية (`/portal/<client-slug>`)** بتصميم بورتفوليو احترافي متجاوب للموبايل وباللغتين العربية والإنجليزية.
 
 ---
